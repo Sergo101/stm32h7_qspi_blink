@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "stm32h7xx_hal.h": "c",
+        "stm32h7xx_hal_conf.h": "c",
+        "gpio.h": "c",
+        "main.h": "c",
+        "gpio_0.h": "c",
+        "math.h": "c",
+        "stm32h7xx.h": "c"
+    }
+}
